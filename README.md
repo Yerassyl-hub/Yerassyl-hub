@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="mailto:yerassyl.github@gmail.com"><img src="https://img.shields.io/badge/Email-yerassyl.github%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/yerasylamangeldi2008"><img src="https://img.shields.io/badge/LinkedIn-Yerassyl%20Amangeldi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/era_aidosuly"><img src="https://img.shields.io/badge/Instagram-era__aidosuly-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <img src="https://img.shields.io/badge/Location-Almaty%2C%20Kazakhstan-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
